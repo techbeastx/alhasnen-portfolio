@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@theme inline {
+@theme {
   --font-marker: var(--font-marker, "Permanent Marker", cursive);
   --font-orbitron: var(--font-orbitron, "Orbitron", sans-serif);
   --font-playfair: var(--font-playfair, serif);
@@ -38,47 +38,42 @@
   100% { transform: translateY(0px); }
 }
 
-@layer base {
+:root {
+  --background: #050507;
+  --foreground: #fcfaf2;
+}
+
+@media (prefers-color-scheme: dark) {
   :root {
-    --background: #050507;
+    --background: #050507; 
     --foreground: #fcfaf2;
   }
-  
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --background: #050507; 
-      --foreground: #fcfaf2;
-    }
-  }
-
-  body {
-    background: var(--background);
-    color: var(--foreground);
-    font-family: var(--font-sans);
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-  }
 }
 
-@layer utilities {
-  .scanline {
-    width: 100%;
-    height: 100px;
-    z-index: 3;
-    background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(0, 243, 255, 0.05) 50%, rgba(0, 0, 0, 0) 100%);
-    opacity: 0.1;
-    position: absolute;
-    bottom: 100%;
-    animation: scanline 10s linear infinite;
-  }
-
-  @keyframes scanline {
-    0% { bottom: 100%; }
-    100% { bottom: -100%; }
-  }
-
-  .glow-text {
-    text-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
-  }
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
+@utility scanline {
+  width: 100%;
+  height: 100px;
+  z-index: 3;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(0, 243, 255, 0.05) 50%, rgba(0, 0, 0, 0) 100%);
+  opacity: 0.1;
+  position: absolute;
+  bottom: 100%;
+  animation: scanline_move 10s linear infinite;
+}
+
+@utility glow-text {
+  text-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
+}
+
+@keyframes scanline_move {
+  0% { bottom: 100%; }
+  100% { bottom: -100%; }
+}
