@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Al Hasnen Portfolio | Advanced Web Engineering
 
-## Getting Started
+A premium, cinematic portfolio website built with **Next.js 15**, **Three.js**, and **Framer Motion**. Inspired by Apple's minimalism and high-energy Anime-Tech aesthetics.
 
-First, run the development server:
+## 🚀 Vision
+Synthesizing elite performance with striking visuals to construct the future of web transcendence.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🛠 Tech Stack
+- **Framework**: Next.js 15 (App Router)
+- **Styling**: Tailwind CSS 4
+- **Animations**: Framer Motion & GSAP
+- **3D Graphics**: Three.js (@react-three/fiber & @react-three/drei)
+- **Typography**: Teko, Permanent Marker, Orbitron
+- **Deployment**: Vercel
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ⚔ Features
+- **Cinematic Hero**: Procedural 3D katanas with mouse-reactive physics.
+- **ScrollStory**: High-fidelity scrolling experience powered by Lenis.
+- **Mobile Optimized**: Fully responsive across all devices without compromising desktop flair.
+- **Advanced UI**: Glassmorphism components, neon accents, and glitch-inspired status bars.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📦 Getting Started
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-## Learn More
+2. **Run development server**:
+   ```bash
+   npm run dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+3. **Build for production**:
+   ```bash
+   npm run build
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📩 Contact
+Hire me on **[Fiverr](https://www.fiverr.com/al_hasnen)** or connect on **[Instagram](https://www.instagram.com/alhasnen12/)**.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*© 2026 Al Hasnen. Build the Transcendence.*
